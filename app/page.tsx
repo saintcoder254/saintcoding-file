@@ -1,4 +1,4 @@
-type Snapshot = { status: string; generated_at?: string; gold_bias?: string; confidence?: number; events?: { name: string; date?: string; importance?: string; status?: string }[]; updates?: { title: string; source: string; published_at?: string; classification: string }[]; };
+import { readFile } from "node:fs/promises";\nimport path from "node:path";\n\ntype Snapshot = { status: string; generated_at?: string; gold_bias?: string; confidence?: number; events?: { name: string; date?: string; importance?: string; status?: string }[]; updates?: { title: string; source: string; published_at?: string; classification: string }[]; };
 
 async function getSnapshot(): Promise<Snapshot> {
   const base = process.env.MACRO_API_URL;
@@ -8,7 +8,7 @@ async function getSnapshot(): Promise<Snapshot> {
       if (r.ok) return await r.json();
     } catch {}
   }
-  return { status: "Backend not connected", gold_bias: "UNASSESSED", confidence: 0, events: [], updates: [] };
+  try {\n    const raw = await readFile(path.join(process.cwd(), "data", "snapshot.json"), "utf8");\n    return JSON.parse(raw) as Snapshot;\n  } catch {\n    return { status: "Backend not connected", gold_bias: "UNASSESSED", confidence: 0, events: [], updates: [] };\n  }
 }
 
 function Panel({ title, children }: { title: string; children: React.ReactNode }) {
