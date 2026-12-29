@@ -1,6 +1,6 @@
 {
   "status": "Scanner executed; source reachability checked",
-  "generated_at": "2026-12-29T10:44:36.315248+00:00",
+  "generated_at": "2026-12-29T18:44:05.778791+00:00",
   "gold_bias": "UNASSESSED",
   "confidence": 0,
   "events": [],
@@ -11,7 +11,7 @@
       "name": "BLS release calendar",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
       "http_status": 200,
-      "checked_at": "2026-12-29T10:44:36.258968+00:00",
+      "checked_at": "2026-12-29T18:44:05.705201+00:00",
       "reachable": true,
       "note": "Reachability check only; parse and validate structured release data before using it."
     },
@@ -20,7 +20,7 @@
       "name": "BEA news release schedule",
       "url": "https://www.bea.gov/news/schedule",
       "http_status": 200,
-      "checked_at": "2026-12-29T10:44:36.228283+00:00",
+      "checked_at": "2026-12-29T18:44:05.778551+00:00",
       "reachable": true,
       "note": "Reachability check only; parse and validate structured release data before using it."
     },
@@ -29,7 +29,7 @@
       "name": "Federal Reserve calendar",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
       "http_status": 200,
-      "checked_at": "2026-12-29T10:44:36.242771+00:00",
+      "checked_at": "2026-12-29T18:44:05.399960+00:00",
       "reachable": true,
       "note": "Reachability check only; parse and validate structured release data before using it."
     },
@@ -38,7 +38,7 @@
       "name": "US Treasury announcements",
       "url": "https://home.treasury.gov/news/press-releases",
       "http_status": 200,
-      "checked_at": "2026-12-29T10:44:36.314947+00:00",
+      "checked_at": "2026-12-29T18:44:05.311778+00:00",
       "reachable": true,
       "note": "Reachability check only; parse and validate structured release data before using it."
     }
